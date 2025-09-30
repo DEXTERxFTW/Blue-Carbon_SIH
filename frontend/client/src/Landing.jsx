@@ -40,18 +40,20 @@ export default function Landing() {
               </div>
               <span className="text-xl font-bold text-gray-900">BlueCarbon MRV</span>
             </div>
-
             <div className="hidden md:flex items-center space-x-8">
               <a href="#features" className="text-gray-700 hover:text-blue-600 transition-colors">Features</a>
+              {/* ===== ADD THIS NEW LINK ===== */}
+              <a href="/marketplace" className="text-gray-700 hover:text-blue-600 transition-colors">Marketplace</a>
+  
               <a href="#solution" className="text-gray-700 hover:text-blue-600 transition-colors">Solution</a>
               <a href="#stakeholders" className="text-gray-700 hover:text-blue-600 transition-colors">Stakeholders</a>
               <a href="#contact" className="text-gray-700 hover:text-blue-600 transition-colors">Contact</a>
-              <button onClick={()=>{
-                navigate('/block')
-              }} className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">
-                Get Started
+              <button onClick={()=>{navigate('/block')}}
+              className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+              Get Started
               </button>
             </div>
+           
 
             <button
               className="md:hidden p-2 rounded-lg hover:bg-gray-100"
